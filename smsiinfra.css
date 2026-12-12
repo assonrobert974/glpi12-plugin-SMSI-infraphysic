@@ -1,0 +1,4 @@
+/* SMSI Infra plugin – style du menu latéral GLPI 12 */
+.plugin-smsiinfra-menu .nav-item .nav-link { border-left: 3px solid transparent; }
+.plugin-smsiinfra-menu .nav-item.active .nav-link { border-left-color: #0ea5e9; background: rgba(14,165,233,0.08); }
+.plugin-smsiinfra-menu .nav-section-title { font-size: 11px; text-transform: uppercase; letter-spacing: .15em; color: #64748b; padding: 8px 12px; }

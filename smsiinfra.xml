@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <name>SMSI – Infrastructure physique (Mercator)</name>
+  <key>smsiinfra</key>
+  <state>stable</state>
+  <logo>https://raw.githubusercontent.com/sourcentis/mercator/master/public/images/mercator.png</logo>
+  <description>
+    <short>
+      <en>Side menu for the physical infrastructure view of an ISMS, inspired by Mercator.</en>
+      <fr>Menu latéral pour la vue infrastructure physique d'un SMSI, inspiré de Mercator.</fr>
+    </short>
+  </description>
+  <homepage>https://github.com/sourcentis/mercator</homepage>
+  <authors><author>Prototype E1</author></authors>
+  <versions>
+    <version>
+      <num>1.0.0</num>
+      <compatibility>~12.0</compatibility>
+    </version>
+  </versions>
+  <langs><lang>fr_FR</lang><lang>en_GB</lang></langs>
+  <license>GPL-3.0</license>
+  <tags>
+    <tag>smsi</tag><tag>iso-27001</tag><tag>mercator</tag><tag>anssi</tag><tag>cartography</tag>
+  </tags>
+</root>
